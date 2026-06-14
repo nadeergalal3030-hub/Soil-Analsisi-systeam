@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Soil Analysis System</title>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="header">
+    🌱 Soil Analysis and Smart Agricultural Guidance System
+  </div>
+
+  <div class="sub">
+    Smart Farming • AI Crop Recommendation • IoT Monitoring
+  </div>
+
+  <div class="container">
+
+    <!-- DASHBOARD -->
+    <div class="dash">
+      <h3>📊 Live Sensor Data</h3>
+
+      <div class="grid">
+        <div class="card">🧪 pH <div class="val" id="ph">--</div>
+        </div>
+        <div class="card">🌱 Soil <div class="val" id="soil">--</div>
+        </div>
+        <div class="card">⚡ TDS <div class="val" id="tds">--</div>
+        </div>
+        <div class="card">🌡️ Temp <div class="val" id="temp">--</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>📈 Soil Graph</h3>
+        <canvas id="soilChart"></canvas>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <div class="box">
+        <h3>🤖 AI Crop Recommendation</h3>
+        <p id="aiText">Waiting for data...</p>
+      </div>
+
+      <div class="box">
+        <h3>💬 Chatbot</h3>
+        <div class="chatBox" id="chatBox"></div><br>
+        <input id="msg" placeholder="Type message...">
+        <button onclick="send()">Send</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

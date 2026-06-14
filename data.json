@@ -1,0 +1,1946 @@
+[
+  {
+    "question": "أزرع إيه في التربة دي؟",
+    "answer": "يتم تحديد المحصول المناسب بناءً على تحليل التربة مثل pH وTDS ونسبة الرطوبة ودرجة الحرارة، ثم اقتراح أفضل محصول مناسب تلقائيًا."
+  },
+  {
+    "question": "ما هو أفضل محصول لهذه التربة؟",
+    "answer": "أفضل محصول يعتمد على نوع التربة ودرجة الملوحة ودرجة الحموضة، ويتم اختياره باستخدام نظام ذكاء اصطناعي لتحليل البيانات الزراعية."
+  },
+  {
+    "question": "إيه أنسب محصول للتربة الرملية؟",
+    "answer": "التربة الرملية تناسب محاصيل مثل البطاطس، الجزر، الفول السوداني والبطيخ لأنها تحتاج تصريف مياه عالي."
+  },
+  {
+    "question": "إيه أنسب محصول للتربة الطينية؟",
+    "answer": "التربة الطينية تناسب الأرز لأنها تحتفظ بالمياه، كما تناسب بعض المحاصيل الورقية مثل القمح في بعض الحالات."
+  },
+  {
+    "question": "إيه أنسب محصول للتربة الطميية؟",
+    "answer": "التربة الطميية (Loamy) هي الأفضل لمعظم المحاصيل مثل القمح، الذرة، الطماطم والخيار بسبب توازن الماء والعناصر الغذائية."
+  },
+  {
+    "question": "هل أزرع قمح ولا ذرة؟",
+    "answer": "القمح مناسب لموسم الشتاء، بينما الذرة مناسبة لموسم الصيف، ويتم الاختيار حسب التربة والمناخ."
+  },
+  {
+    "question": "ما هو أفضل محصول مربح؟",
+    "answer": "المحاصيل عالية الربح تختلف حسب السوق، لكن الطماطم، الفراولة، والذرة من المحاصيل ذات الإنتاجية العالية."
+  },
+  {
+    "question": "هل يمكن زراعة أكثر من محصول في نفس الأرض؟",
+    "answer": "نعم، يمكن استخدام نظام الدورة الزراعية أو الزراعة المتتابعة لتحسين التربة وزيادة الإنتاج."
+  },
+  {
+    "question": "لماذا النظام اختار هذا المحصول؟",
+    "answer": "لأن النظام يحلل بيانات التربة والمياه ويقارنها بمتطلبات كل محصول لاختيار الأنسب والأعلى إنتاجية."
+  },
+  {
+    "question": "هل يمكن زراعة الطماطم في أي تربة؟",
+    "answer": "الطماطم تنجح أفضل في التربة الطميية جيدة التصريف، لكنها لا تنجح في التربة سيئة الصرف أو شديدة الملوحة."
+  },
+  {
+    "question": "ما علاقة pH التربة باختيار المحصول؟",
+    "answer": "pH التربة يؤثر على امتصاص النبات للعناصر الغذائية، وكل محصول له مدى pH مناسب للنمو."
+  },
+  {
+    "question": "هل التربة المالحة تصلح للزراعة؟",
+    "answer": "يمكن الزراعة في التربة المالحة لكن باستخدام محاصيل مقاومة للملوحة أو تحسين التربة أولًا."
+  },
+  {
+    "question": "كيف أعرف أن التربة مناسبة للزراعة؟",
+    "answer": "عن طريق تحليل التربة (pH - TDS - الرطوبة - العناصر الغذائية) ثم مقارنة النتائج بمتطلبات المحاصيل."
+  },
+  {
+    "question": "ما هي المحاصيل المناسبة في الصيف؟",
+    "answer": "في الصيف يمكن زراعة الذرة، الطماطم، الخيار، والبطيخ لأنها تتحمل الحرارة العالية."
+  },
+  {
+    "question": "ما هي المحاصيل المناسبة في الشتاء؟",
+    "answer": "في الشتاء يمكن زراعة القمح، الشعير، البازلاء، والفول لأنها تتحمل البرودة."
+  },
+  {
+    "question": "هل أزرع القمح في أرض رملية؟",
+    "answer": "لا يفضل زراعة القمح في التربة الرملية لأنه يحتاج تربة طميية تحتفظ بالماء والعناصر الغذائية."
+  },
+  {
+    "question": "هل أزرع الأرز في التربة الرملية؟",
+    "answer": "لا، الأرز يحتاج تربة طينية تحتفظ بالمياه لفترات طويلة."
+  },
+  {
+    "question": "ما الفرق بين اختيار المحصول يدويًا واختيار النظام الذكي؟",
+    "answer": "الاختيار اليدوي يعتمد على خبرة المزارع، بينما النظام الذكي يعتمد على تحليل بيانات التربة والمقارنة العلمية بين المحاصيل."
+  },
+  {
+    "question": "هل يمكن للنظام اقتراح أكثر من محصول؟",
+    "answer": "نعم، يمكن للنظام اقتراح أكثر من محصول مع ترتيبهم حسب الأفضلية والإنتاجية."
+  },
+  {
+    "question": "كيف أزيد إنتاجية المحصول بعد اختياره؟",
+    "answer": "عن طريق تحسين الري، استخدام السماد المناسب، مراقبة التربة، ومكافحة الآفات بشكل منتظم."
+  },
+  {
+    "question": "What should I plant in this soil?",
+    "answer": "The suitable crop is determined based on soil analysis such as pH, TDS, moisture, and temperature, then the system recommends the best crop automatically."
+  },
+  {
+    "question": "What is the best crop for this soil?",
+    "answer": "The best crop depends on soil type, salinity, and pH level, and is selected using an AI system that analyzes agricultural data."
+  },
+  {
+    "question": "What crops are suitable for sandy soil?",
+    "answer": "Sandy soil is suitable for crops like potatoes, carrots, peanuts, and watermelon because it has good drainage."
+  },
+  {
+    "question": "What crops are suitable for clay soil?",
+    "answer": "Clay soil is suitable for rice because it retains water, and it can also support some crops like wheat in certain conditions."
+  },
+  {
+    "question": "What crops are suitable for loamy soil?",
+    "answer": "Loamy soil is ideal for most crops such as wheat, maize, tomatoes, and cucumbers due to its balanced water and nutrients."
+  },
+  {
+    "question": "Should I plant wheat or maize?",
+    "answer": "Wheat is suitable for winter, while maize is suitable for summer. The choice depends on soil and climate conditions."
+  },
+  {
+    "question": "What is the most profitable crop?",
+    "answer": "Profitable crops vary depending on the market, but tomatoes, strawberries, and maize are often high-yield crops."
+  },
+  {
+    "question": "Can I grow more than one crop in the same land?",
+    "answer": "Yes, you can use crop rotation or sequential planting to improve soil fertility and increase productivity."
+  },
+  {
+    "question": "Why did the system choose this crop?",
+    "answer": "Because the system analyzes soil and environmental data and compares it with crop requirements to select the most suitable and productive crop."
+  },
+  {
+    "question": "Can tomatoes grow in any soil?",
+    "answer": "Tomatoes grow best in well-drained loamy soil and do not perform well in poorly drained or highly saline soils."
+  },
+  {
+    "question": "What is the role of soil pH in crop selection?",
+    "answer": "Soil pH affects how plants absorb nutrients, and each crop has an optimal pH range for growth."
+  },
+  {
+    "question": "Can saline soil be used for farming?",
+    "answer": "Yes, but with salt-tolerant crops or by improving the soil conditions first."
+  },
+  {
+    "question": "How do I know if the soil is suitable for farming?",
+    "answer": "By analyzing soil parameters such as pH, TDS, moisture, and nutrients, then comparing them with crop requirements."
+  },
+  {
+    "question": "What crops are suitable for summer?",
+    "answer": "In summer, crops like maize, tomatoes, cucumbers, and watermelon are suitable as they tolerate high temperatures."
+  },
+  {
+    "question": "What crops are suitable for winter?",
+    "answer": "In winter, crops like wheat, barley, peas, and beans are suitable as they tolerate cold weather."
+  },
+  {
+    "question": "Can I plant wheat in sandy soil?",
+    "answer": "It is not recommended because wheat prefers loamy soil that retains water and nutrients."
+  },
+  {
+    "question": "Can I plant rice in sandy soil?",
+    "answer": "No, rice requires clay soil that can retain water for long periods."
+  },
+  {
+    "question": "What is the difference between manual crop selection and AI-based selection?",
+    "answer": "Manual selection depends on farmer experience, while AI-based selection relies on data analysis and scientific comparison between crops."
+  },
+  {
+    "question": "Can the system recommend more than one crop?",
+    "answer": "Yes, the system can recommend multiple crops ranked by suitability and productivity."
+  },
+  {
+    "question": "How can I increase crop productivity after selection?",
+    "answer": "By improving irrigation, using proper fertilizers, monitoring soil conditions, and controlling pests regularly."
+  },
+  {
+    "question": "ما أنواع التربة الزراعية؟",
+    "answer": "تشمل التربة الرملية، الطينية، الطميية، الجيرية، والملحية، ولكل نوع خصائص مختلفة تؤثر على الزراعة."
+  },
+  {
+    "question": "ما هي التربة الرملية؟",
+    "answer": "التربة الرملية خفيفة وسريعة التصريف للمياه لكنها فقيرة في العناصر الغذائية."
+  },
+  {
+    "question": "ما هي التربة الطينية؟",
+    "answer": "التربة الطينية ثقيلة وتحتفظ بالمياه لفترة طويلة لكنها تحتاج تهوية جيدة."
+  },
+  {
+    "question": "ما هي التربة الطميية؟",
+    "answer": "التربة الطميية هي الأفضل لمعظم المحاصيل لأنها متوازنة في الماء والعناصر الغذائية."
+  },
+  {
+    "question": "ما هي التربة الجيرية؟",
+    "answer": "تحتوي على نسبة عالية من الكالسيوم وقد تؤثر على امتصاص بعض العناصر الغذائية."
+  },
+  {
+    "question": "ما هي التربة المالحة؟",
+    "answer": "تحتوي على نسبة عالية من الأملاح وتؤثر سلبًا على نمو النباتات."
+  },
+  {
+    "question": "كيف أعرف نوع التربة؟",
+    "answer": "يمكن معرفة نوع التربة من خلال تحليلها أو فحص قوامها وملمسها."
+  },
+  {
+    "question": "ما أفضل تربة للزراعة؟",
+    "answer": "التربة الطميية هي الأفضل لأنها متوازنة في التصريف والاحتفاظ بالمياه."
+  },
+  {
+    "question": "هل التربة الرملية جيدة؟",
+    "answer": "هي جيدة لبعض المحاصيل لكنها تحتاج تحسين بالسماد العضوي."
+  },
+  {
+    "question": "هل التربة الطينية جيدة؟",
+    "answer": "جيدة لبعض المحاصيل لكنها تحتاج تحسين التهوية والتصريف."
+  },
+  {
+    "question": "كيف أحسن التربة الرملية؟",
+    "answer": "بإضافة سماد عضوي وزيادة المواد التي تحتفظ بالماء."
+  },
+  {
+    "question": "كيف أحسن التربة الطينية؟",
+    "answer": "بإضافة رمل ومواد عضوية لتحسين التهوية."
+  },
+  {
+    "question": "ما تأثير نوع التربة على المحصول؟",
+    "answer": "يؤثر على امتصاص الماء والعناصر الغذائية وبالتالي الإنتاج."
+  },
+  {
+    "question": "هل كل النباتات تنمو في نفس التربة؟",
+    "answer": "لا، كل نبات له نوع تربة مناسب."
+  },
+  {
+    "question": "ما الفرق بين الرملية والطينية؟",
+    "answer": "الرملية تصرف الماء بسرعة، والطينية تحتفظ به."
+  },
+  {
+    "question": "هل يمكن الزراعة في التربة المالحة؟",
+    "answer": "نعم ولكن باستخدام محاصيل مقاومة أو تحسين التربة."
+  },
+  {
+    "question": "كيف أتعامل مع التربة المالحة؟",
+    "answer": "بغسل التربة بالمياه وإضافة مواد عضوية."
+  },
+  {
+    "question": "هل التربة تؤثر على الري؟",
+    "answer": "نعم، التربة الرملية تحتاج ري أكثر من الطينية."
+  },
+  {
+    "question": "ما هي خصائص التربة الجيدة؟",
+    "answer": "جيدة التصريف، غنية بالعناصر، ومتوازنة في الرطوبة."
+  },
+  {
+    "question": "هل يمكن تغيير نوع التربة؟",
+    "answer": "لا يمكن تغييره بالكامل لكن يمكن تحسينه."
+  },
+  {
+    "question": "كيف تؤثر التربة على نمو الجذور؟",
+    "answer": "التربة الجيدة تساعد الجذور على النمو والانتشار بسهولة."
+  },
+  {
+    "question": "ما علاقة التربة بالمياه؟",
+    "answer": "التربة تتحكم في كمية المياه التي يحتفظ بها النبات."
+  },
+  {
+    "question": "هل التربة الجيرية مناسبة؟",
+    "answer": "مناسبة لبعض النباتات مع إضافة عناصر غذائية."
+  },
+  {
+    "question": "ما أفضل تربة للخضروات؟",
+    "answer": "التربة الطميية هي الأفضل للخضروات."
+  },
+  {
+    "question": "ما أفضل تربة للحبوب؟",
+    "answer": "التربة الطميية والطينية الخفيفة مناسبة للحبوب."
+  },
+  {
+    "question": "هل التربة تؤثر على السماد؟",
+    "answer": "نعم، نوع التربة يحدد كمية ونوع السماد المستخدم."
+  },
+  {
+    "question": "كيف أعرف أن التربة ضعيفة؟",
+    "answer": "ضعف النمو واصفرار النباتات دليل على ضعف التربة."
+  },
+  {
+    "question": "كيف أزيد خصوبة التربة؟",
+    "answer": "بإضافة سماد عضوي وتحسين الري."
+  },
+  {
+    "question": "ما هي التربة الخصبة؟",
+    "answer": "هي التربة الغنية بالعناصر الغذائية."
+  },
+  {
+    "question": "هل يمكن استخدام نفس التربة دائمًا؟",
+    "answer": "يفضل تغيير المحاصيل (دورة زراعية) للحفاظ على التربة."
+  },
+  {
+    "question": "What are the types of agricultural soil?",
+    "answer": "Soil types include sandy, clay, loamy, calcareous, and saline soils, each with different properties affecting agriculture."
+  },
+  {
+    "question": "What is sandy soil?",
+    "answer": "Sandy soil is light and drains water quickly but is poor in nutrients."
+  },
+  {
+    "question": "What is clay soil?",
+    "answer": "Clay soil is heavy and retains water for a long time but requires good aeration."
+  },
+  {
+    "question": "What is loamy soil?",
+    "answer": "Loamy soil is the best for most crops because it balances water retention and nutrients."
+  },
+  {
+    "question": "What is calcareous soil?",
+    "answer": "Calcareous soil contains a high percentage of calcium and may affect nutrient absorption."
+  },
+  {
+    "question": "What is saline soil?",
+    "answer": "Saline soil contains high levels of salts, which negatively affect plant growth."
+  },
+  {
+    "question": "How can I identify my soil type?",
+    "answer": "You can identify soil type by analyzing it or examining its texture, structure, and water retention ability."
+  },
+  {
+    "question": "What is the best soil for farming?",
+    "answer": "Loamy soil is the best because it provides a balance between drainage and water retention."
+  },
+  {
+    "question": "Is sandy soil good?",
+    "answer": "It is suitable for some crops but needs improvement with organic fertilizers."
+  },
+  {
+    "question": "Is clay soil good?",
+    "answer": "It is suitable for some crops but needs better aeration and drainage."
+  },
+  {
+    "question": "How can I improve sandy soil?",
+    "answer": "By adding organic matter to increase its ability to retain water."
+  },
+  {
+    "question": "How can I improve clay soil?",
+    "answer": "By adding sand and organic materials to improve aeration."
+  },
+  {
+    "question": "How does soil type affect crops?",
+    "answer": "Soil type affects water and nutrient absorption, which impacts crop productivity."
+  },
+  {
+    "question": "Do all plants grow in the same soil?",
+    "answer": "No, each plant requires a specific soil type that suits its needs."
+  },
+  {
+    "question": "What is the difference between sandy and clay soil?",
+    "answer": "Sandy soil drains water quickly, while clay soil retains water for a long time."
+  },
+  {
+    "question": "Can crops grow in saline soil?",
+    "answer": "Yes, but with salt-tolerant crops or by improving the soil first."
+  },
+  {
+    "question": "How do I treat saline soil?",
+    "answer": "By washing the soil with good water and adding organic matter."
+  },
+  {
+    "question": "Does soil type affect irrigation?",
+    "answer": "Yes, sandy soil needs more frequent irrigation than clay soil."
+  },
+  {
+    "question": "What are the characteristics of good soil?",
+    "answer": "Good soil has proper drainage, rich nutrients, and balanced moisture."
+  },
+  {
+    "question": "Can soil type be changed?",
+    "answer": "It cannot be completely changed, but it can be improved."
+  },
+  {
+    "question": "How does soil affect root growth?",
+    "answer": "Good soil allows roots to grow and spread easily."
+  },
+  {
+    "question": "What is the relationship between soil and water?",
+    "answer": "Soil controls how much water is retained and available to plants."
+  },
+  {
+    "question": "Is calcareous soil suitable for farming?",
+    "answer": "Yes, for some crops, with the addition of nutrients to compensate for deficiencies."
+  },
+  {
+    "question": "What is the best soil for vegetables?",
+    "answer": "Loamy soil is the best for vegetables."
+  },
+  {
+    "question": "What is the best soil for grains?",
+    "answer": "Loamy and light clay soils are suitable for grains."
+  },
+  {
+    "question": "Does soil affect fertilizer use?",
+    "answer": "Yes, soil type determines the amount and type of fertilizer needed."
+  },
+  {
+    "question": "How do I know if the soil is weak?",
+    "answer": "Poor growth and yellowing plants indicate weak soil."
+  },
+  {
+    "question": "How can I increase soil fertility?",
+    "answer": "By adding organic fertilizers and improving irrigation."
+  },
+  {
+    "question": "What is fertile soil?",
+    "answer": "It is soil rich in nutrients necessary for plant growth."
+  },
+  {
+    "question": "Can I use the same soil continuously?",
+    "answer": "It is better to use crop rotation to maintain soil health."
+  },
+  {
+    "question": "ما هو الري الزراعي؟",
+    "answer": "الري الزراعي هو عملية تزويد النباتات بالمياه بشكل منتظم لتعويض نقص الأمطار وضمان نمو المحصول."
+  },
+  {
+    "question": "ما أفضل وقت لري النباتات؟",
+    "answer": "أفضل وقت هو الصباح الباكر أو بعد غروب الشمس لتقليل فقد المياه بالتبخر."
+  },
+  {
+    "question": "كل قد إيه أروي المحصول؟",
+    "answer": "يعتمد على نوع النبات والتربة، لكن غالبًا كل 3 إلى 10 أيام."
+  },
+  {
+    "question": "هل الري الزائد يضر النبات؟",
+    "answer": "نعم، الري الزائد يسبب تعفن الجذور ويؤدي إلى ضعف النبات."
+  },
+  {
+    "question": "هل قلة الري تضر النبات؟",
+    "answer": "نعم، قلة المياه تؤدي إلى ذبول النبات وضعف النمو."
+  },
+  {
+    "question": "كيف أعرف أن النبات يحتاج ماء؟",
+    "answer": "من خلال جفاف التربة أو ذبول الأوراق."
+  },
+  {
+    "question": "ما كمية المياه المناسبة للنبات؟",
+    "answer": "تختلف حسب نوع النبات، لكن يجب أن تصل المياه إلى جذور النبات بدون زيادة."
+  },
+  {
+    "question": "هل نوع التربة يؤثر على الري؟",
+    "answer": "نعم، التربة الرملية تحتاج ري متكرر، والطينية تحتاج ري أقل."
+  },
+  {
+    "question": "ما هي طرق الري؟",
+    "answer": "تشمل الري بالغمر، الري بالتنقيط، والري بالرش."
+  },
+  {
+    "question": "ما هو الري بالتنقيط؟",
+    "answer": "هو نظام ري يوفر المياه مباشرة لجذور النبات بكميات قليلة وبشكل مستمر."
+  },
+  {
+    "question": "ما هو الري بالغمر؟",
+    "answer": "هو غمر الأرض بالمياه ويستخدم في بعض المحاصيل مثل الأرز."
+  },
+  {
+    "question": "ما هو الري بالرش؟",
+    "answer": "هو توزيع المياه على شكل رذاذ يشبه المطر."
+  },
+  {
+    "question": "أي نظام ري أفضل؟",
+    "answer": "الري بالتنقيط هو الأفضل لأنه يوفر المياه ويقلل الهدر."
+  },
+  {
+    "question": "هل يمكن الري في وقت الظهر؟",
+    "answer": "لا يفضل لأن الحرارة العالية تسبب تبخر الماء بسرعة."
+  },
+  {
+    "question": "كيف أقلل استهلاك المياه؟",
+    "answer": "باستخدام الري بالتنقيط والري في الأوقات المناسبة."
+  },
+  {
+    "question": "هل المياه المالحة تصلح للري؟",
+    "answer": "يمكن استخدامها لبعض النباتات المقاومة للملوحة."
+  },
+  {
+    "question": "ما تأثير الري الزائد على التربة؟",
+    "answer": "يؤدي إلى فقد العناصر الغذائية وتدهور التربة."
+  },
+  {
+    "question": "ما تأثير نقص المياه على المحصول؟",
+    "answer": "يقلل الإنتاج ويسبب ضعف النمو."
+  },
+  {
+    "question": "هل تختلف كمية الري حسب الموسم؟",
+    "answer": "نعم، تزيد في الصيف وتقل في الشتاء."
+  },
+  {
+    "question": "كيف أضبط مواعيد الري؟",
+    "answer": "حسب نوع النبات، التربة، ودرجة الحرارة."
+  },
+  {
+    "question": "هل الري يؤثر على الإنتاج؟",
+    "answer": "نعم، الري المناسب يزيد الإنتاج بشكل كبير."
+  },
+  {
+    "question": "هل يمكن استخدام مياه الأمطار؟",
+    "answer": "نعم، وهي مصدر جيد للري إذا تم تجميعها."
+  },
+  {
+    "question": "ما هي علامات الري الزائد؟",
+    "answer": "اصفرار الأوراق وتعفن الجذور."
+  },
+  {
+    "question": "ما هي علامات نقص الري؟",
+    "answer": "ذبول الأوراق وجفاف التربة."
+  },
+  {
+    "question": "هل كل النباتات تحتاج نفس كمية المياه؟",
+    "answer": "لا، تختلف حسب نوع النبات."
+  },
+  {
+    "question": "هل يمكن الري يوميًا؟",
+    "answer": "بعض النباتات تحتاج ري يومي لكن معظمها لا."
+  },
+  {
+    "question": "كيف يؤثر المناخ على الري؟",
+    "answer": "الحرارة تزيد الحاجة للمياه."
+  },
+  {
+    "question": "ما أفضل طريقة لري الأراضي الرملية؟",
+    "answer": "الري بالتنقيط لأنه يقلل فقد المياه."
+  },
+  {
+    "question": "ما أفضل طريقة لري الأراضي الطينية؟",
+    "answer": "الري المعتدل لتجنب تراكم المياه."
+  },
+  {
+    "question": "هل الري ليلاً مفيد؟",
+    "answer": "نعم، لأنه يقلل التبخر."
+  },
+  {
+    "question": "What is agricultural irrigation?",
+    "answer": "Agricultural irrigation is the process of supplying water to plants regularly to compensate for lack of rainfall and ensure crop growth."
+  },
+  {
+    "question": "What is the best time to irrigate plants?",
+    "answer": "The best time is early morning or after sunset to reduce water loss due to evaporation."
+  },
+  {
+    "question": "How often should I irrigate crops?",
+    "answer": "It depends on the plant type and soil, but usually every 3 to 10 days."
+  },
+  {
+    "question": "Does over-irrigation harm plants?",
+    "answer": "Yes, over-irrigation can cause root rot and weaken the plant."
+  },
+  {
+    "question": "Does lack of irrigation harm plants?",
+    "answer": "Yes, insufficient water leads to wilting and poor growth."
+  },
+  {
+    "question": "How do I know if a plant needs water?",
+    "answer": "By checking dry soil or observing wilting leaves."
+  },
+  {
+    "question": "What is the appropriate amount of water for plants?",
+    "answer": "It varies by plant type, but water should reach the roots without excess."
+  },
+  {
+    "question": "Does soil type affect irrigation?",
+    "answer": "Yes, sandy soil needs frequent watering, while clay soil requires less."
+  },
+  {
+    "question": "What are the irrigation methods?",
+    "answer": "They include flood irrigation, drip irrigation, and sprinkler irrigation."
+  },
+  {
+    "question": "What is drip irrigation?",
+    "answer": "It is a system that delivers water directly to plant roots in small, continuous amounts."
+  },
+  {
+    "question": "What is flood irrigation?",
+    "answer": "It involves flooding the land with water and is used for crops like rice."
+  },
+  {
+    "question": "What is sprinkler irrigation?",
+    "answer": "It distributes water in the form of droplets similar to rain."
+  },
+  {
+    "question": "Which irrigation system is best?",
+    "answer": "Drip irrigation is the best because it saves water and reduces waste."
+  },
+  {
+    "question": "Can I irrigate at noon?",
+    "answer": "It is not recommended because high temperatures cause rapid evaporation."
+  },
+  {
+    "question": "How can I reduce water consumption?",
+    "answer": "By using drip irrigation and watering at appropriate times."
+  },
+  {
+    "question": "Can saline water be used for irrigation?",
+    "answer": "It can be used for salt-tolerant plants."
+  },
+  {
+    "question": "What is the effect of over-irrigation on soil?",
+    "answer": "It leads to nutrient loss and soil degradation."
+  },
+  {
+    "question": "What is the effect of water shortage on crops?",
+    "answer": "It reduces productivity and weakens plant growth."
+  },
+  {
+    "question": "Does irrigation frequency vary by season?",
+    "answer": "Yes, it increases in summer and decreases in winter."
+  },
+  {
+    "question": "How can I schedule irrigation?",
+    "answer": "Based on plant type, soil, and temperature."
+  },
+  {
+    "question": "Does irrigation affect productivity?",
+    "answer": "Yes, proper irrigation significantly increases crop yield."
+  },
+  {
+    "question": "Can rainwater be used for irrigation?",
+    "answer": "Yes, it is a good source if collected properly."
+  },
+  {
+    "question": "What are the signs of over-irrigation?",
+    "answer": "Yellowing leaves and root rot."
+  },
+  {
+    "question": "What are the signs of under-irrigation?",
+    "answer": "Wilting leaves and dry soil."
+  },
+  {
+    "question": "Do all plants need the same amount of water?",
+    "answer": "No, water requirements vary depending on the plant."
+  },
+  {
+    "question": "Can I irrigate daily?",
+    "answer": "Some plants need daily watering, but most do not."
+  },
+  {
+    "question": "How does climate affect irrigation?",
+    "answer": "Higher temperatures increase water needs."
+  },
+  {
+    "question": "What is the best irrigation method for sandy soil?",
+    "answer": "Drip irrigation is best to reduce water loss."
+  },
+  {
+    "question": "What is the best irrigation method for clay soil?",
+    "answer": "Moderate irrigation to avoid water accumulation."
+  },
+  {
+    "question": "Is night irrigation beneficial?",
+    "answer": "Yes, it reduces water evaporation."
+  },
+  {
+    "question": "ما هو السماد الزراعي؟",
+    "answer": "السماد الزراعي هو مادة تضاف إلى التربة لتزويد النباتات بالعناصر الغذائية اللازمة للنمو."
+  },
+  {
+    "question": "ما أنواع السماد؟",
+    "answer": "تشمل السماد العضوي والسماد الكيميائي ولكل نوع استخداماته."
+  },
+  {
+    "question": "ما هو السماد العضوي؟",
+    "answer": "هو سماد طبيعي مثل الكمبوست وروث الحيوانات يحسن التربة على المدى الطويل."
+  },
+  {
+    "question": "ما هو السماد الكيميائي؟",
+    "answer": "هو سماد مصنع يحتوي على عناصر غذائية مركزة مثل النيتروجين والفوسفور والبوتاسيوم."
+  },
+  {
+    "question": "ما هو سماد NPK؟",
+    "answer": "هو سماد يحتوي على النيتروجين والفوسفور والبوتاسيوم وهي عناصر أساسية لنمو النبات."
+  },
+  {
+    "question": "متى أضيف السماد؟",
+    "answer": "يتم إضافة السماد العضوي قبل الزراعة، والكيميائي أثناء نمو النبات."
+  },
+  {
+    "question": "كم مرة أستخدم السماد؟",
+    "answer": "يعتمد على نوع النبات، لكن غالبًا كل 2-4 أسابيع."
+  },
+  {
+    "question": "هل زيادة السماد تضر النبات؟",
+    "answer": "نعم، الإفراط في السماد يؤدي إلى حرق الجذور وضعف النبات."
+  },
+  {
+    "question": "ما أعراض نقص السماد؟",
+    "answer": "اصفرار الأوراق وضعف النمو وقلة الإنتاج."
+  },
+  {
+    "question": "ما أفضل سماد للنباتات؟",
+    "answer": "يعتمد على نوع النبات، لكن NPK مع السماد العضوي يعتبر الأفضل بشكل عام."
+  },
+  {
+    "question": "هل يمكن استخدام السماد العضوي فقط؟",
+    "answer": "نعم، لكنه قد يكون أبطأ في التأثير مقارنة بالكيميائي."
+  },
+  {
+    "question": "هل السماد يؤثر على الإنتاج؟",
+    "answer": "نعم، السماد المناسب يزيد الإنتاج بشكل كبير."
+  },
+  {
+    "question": "ما الفرق بين السماد العضوي والكيميائي؟",
+    "answer": "العضوي يحسن التربة على المدى الطويل، والكيميائي يعطي نتائج سريعة."
+  },
+  {
+    "question": "هل يمكن خلط أنواع السماد؟",
+    "answer": "نعم، يمكن خلط العضوي مع الكيميائي للحصول على أفضل نتائج."
+  },
+  {
+    "question": "كيف أختار السماد المناسب؟",
+    "answer": "حسب نوع النبات واحتياجاته والعناصر الموجودة في التربة."
+  },
+  {
+    "question": "هل نوع التربة يؤثر على السماد؟",
+    "answer": "نعم، التربة تحدد نوع وكمية السماد المطلوب."
+  },
+  {
+    "question": "هل يمكن استخدام السماد في أي وقت؟",
+    "answer": "لا، يجب استخدامه في أوقات مناسبة لنمو النبات."
+  },
+  {
+    "question": "ما هو التسميد الورقي؟",
+    "answer": "هو رش السماد على أوراق النبات بدلاً من إضافته للتربة."
+  },
+  {
+    "question": "ما فوائد التسميد الورقي؟",
+    "answer": "يساعد على امتصاص سريع للعناصر الغذائية."
+  },
+  {
+    "question": "هل التسميد الورقي يغني عن التسميد الأرضي؟",
+    "answer": "لا، هو مكمل فقط وليس بديلًا."
+  },
+  {
+    "question": "كيف أستخدم السماد بشكل صحيح؟",
+    "answer": "باتباع الجرعات الموصى بها وتوزيعه بالتساوي."
+  },
+  {
+    "question": "هل السماد يؤثر على طعم المحصول؟",
+    "answer": "نعم، الاستخدام الصحيح يحسن الجودة والطعم."
+  },
+  {
+    "question": "هل السماد العضوي آمن؟",
+    "answer": "نعم، وهو صديق للبيئة."
+  },
+  {
+    "question": "هل السماد الكيميائي خطر؟",
+    "answer": "قد يكون خطر إذا استخدم بكميات كبيرة."
+  },
+  {
+    "question": "ما أفضل سماد للخضروات؟",
+    "answer": "سماد NPK مع إضافة سماد عضوي."
+  },
+  {
+    "question": "ما أفضل سماد للفواكه؟",
+    "answer": "سماد غني بالبوتاسيوم لتحسين الإنتاج."
+  },
+  {
+    "question": "كيف أعرف أن النبات يحتاج سماد؟",
+    "answer": "من خلال ضعف النمو واصفرار الأوراق."
+  },
+  {
+    "question": "هل يمكن تسميد النباتات يوميًا؟",
+    "answer": "لا، يجب ترك فترات بين كل عملية تسميد."
+  },
+  {
+    "question": "هل السماد يؤثر على التربة؟",
+    "answer": "نعم، يحسن خصوبة التربة عند الاستخدام الصحيح."
+  },
+  {
+    "question": "كيف أزيد خصوبة التربة بالسماد؟",
+    "answer": "بإضافة سماد عضوي بشكل منتظم."
+  },
+  {
+    "question": "What is agricultural fertilizer?",
+    "answer": "Agricultural fertilizer is a substance added to soil to provide plants with essential nutrients for growth."
+  },
+  {
+    "question": "What are the types of fertilizers?",
+    "answer": "They include organic and chemical fertilizers, each with its own uses."
+  },
+  {
+    "question": "What is organic fertilizer?",
+    "answer": "It is a natural fertilizer such as compost and animal manure that improves soil over time."
+  },
+  {
+    "question": "What is chemical fertilizer?",
+    "answer": "It is a manufactured fertilizer containing concentrated nutrients like nitrogen, phosphorus, and potassium."
+  },
+  {
+    "question": "What is NPK fertilizer?",
+    "answer": "It is a fertilizer containing nitrogen, phosphorus, and potassium, which are essential for plant growth."
+  },
+  {
+    "question": "When should I apply fertilizer?",
+    "answer": "Organic fertilizer is applied before planting, while chemical fertilizers are used during plant growth."
+  },
+  {
+    "question": "How often should I use fertilizer?",
+    "answer": "It depends on the plant type, but usually every 2–4 weeks."
+  },
+  {
+    "question": "Does over-fertilization harm plants?",
+    "answer": "Yes, excessive fertilizer can burn roots and weaken the plant."
+  },
+  {
+    "question": "What are the symptoms of fertilizer deficiency?",
+    "answer": "Yellowing leaves, weak growth, and low productivity."
+  },
+  {
+    "question": "What is the best fertilizer for plants?",
+    "answer": "It depends on the plant, but NPK combined with organic fertilizer is generally effective."
+  },
+  {
+    "question": "Can I use only organic fertilizer?",
+    "answer": "Yes, but it may act slower compared to chemical fertilizers."
+  },
+  {
+    "question": "Does fertilizer affect yield?",
+    "answer": "Yes, proper fertilization significantly increases yield."
+  },
+  {
+    "question": "What is the difference between organic and chemical fertilizers?",
+    "answer": "Organic fertilizers improve soil over time, while chemical fertilizers provide quick results."
+  },
+  {
+    "question": "Can different fertilizers be mixed?",
+    "answer": "Yes, organic and chemical fertilizers can be combined for better results."
+  },
+  {
+    "question": "How do I choose the right fertilizer?",
+    "answer": "Based on plant type, its needs, and soil nutrient content."
+  },
+  {
+    "question": "Does soil type affect fertilizer use?",
+    "answer": "Yes, soil type determines the amount and type of fertilizer needed."
+  },
+  {
+    "question": "Can fertilizer be used at any time?",
+    "answer": "No, it should be applied at appropriate stages of plant growth."
+  },
+  {
+    "question": "What is foliar fertilization?",
+    "answer": "It is spraying fertilizer directly on plant leaves instead of applying it to the soil."
+  },
+  {
+    "question": "What are the benefits of foliar fertilization?",
+    "answer": "It allows quick absorption of nutrients by plants."
+  },
+  {
+    "question": "Can foliar fertilization replace soil fertilization?",
+    "answer": "No, it is only a supplement, not a replacement."
+  },
+  {
+    "question": "How do I use fertilizer correctly?",
+    "answer": "By following recommended doses and distributing it evenly."
+  },
+  {
+    "question": "Does fertilizer affect crop taste?",
+    "answer": "Yes, proper use improves quality and taste."
+  },
+  {
+    "question": "Is organic fertilizer safe?",
+    "answer": "Yes, it is environmentally friendly."
+  },
+  {
+    "question": "Is chemical fertilizer dangerous?",
+    "answer": "It can be harmful if used excessively."
+  },
+  {
+    "question": "What is the best fertilizer for vegetables?",
+    "answer": "NPK fertilizer combined with organic fertilizer."
+  },
+  {
+    "question": "What is the best fertilizer for fruits?",
+    "answer": "Fertilizers rich in potassium to improve production."
+  },
+  {
+    "question": "How do I know if plants need fertilizer?",
+    "answer": "By observing weak growth and yellowing leaves."
+  },
+  {
+    "question": "Can I fertilize plants daily?",
+    "answer": "No, there should be intervals between applications."
+  },
+  {
+    "question": "Does fertilizer affect soil?",
+    "answer": "Yes, it improves soil fertility when used properly."
+  },
+  {
+    "question": "How can I increase soil fertility using fertilizer?",
+    "answer": "By regularly adding organic fertilizer."
+  },
+  {
+    "question": "كيف أبدأ الزراعة؟",
+    "answer": "ابدأ بتجهيز التربة، اختيار المحصول المناسب، ثم الزراعة والري والمتابعة."
+  },
+  {
+    "question": "ما خطوات زراعة أي محصول؟",
+    "answer": "تحضير التربة، إضافة السماد، زراعة البذور، الري، التسميد، ثم الحصاد."
+  },
+  {
+    "question": "كيف أزرع القمح؟",
+    "answer": "يتم حرث الأرض، ثم نثر البذور، والري بعد الزراعة، والتسميد، والحصاد بعد 4 أشهر."
+  },
+  {
+    "question": "كيف أزرع الذرة؟",
+    "answer": "تزرع البذور في صفوف، مع ري منتظم، وتسميد بعد أسبوعين."
+  },
+  {
+    "question": "كيف أزرع الطماطم؟",
+    "answer": "تزرع الشتلات، مع دعم النبات، والري المنتظم، والتسميد المستمر."
+  },
+  {
+    "question": "كيف أزرع البطاطس؟",
+    "answer": "تزرع قطع البطاطس في التربة، مع ري منتظم وتسميد."
+  },
+  {
+    "question": "كيف أزرع الخيار؟",
+    "answer": "تزرع البذور أو الشتلات، مع توفير دعم وري منتظم."
+  },
+  {
+    "question": "كيف أزرع البصل؟",
+    "answer": "تزرع الشتلات في صفوف، مع ري معتدل."
+  },
+  {
+    "question": "كيف أزرع الفلفل؟",
+    "answer": "تزرع الشتلات في تربة جيدة، مع ري وتسميد منتظم."
+  },
+  {
+    "question": "كيف أزرع الفراولة؟",
+    "answer": "تزرع الشتلات في تربة جيدة التصريف، مع ري خفيف مستمر."
+  },
+  {
+    "question": "ما أفضل وقت للزراعة؟",
+    "answer": "يختلف حسب المحصول، فهناك محاصيل صيفية وشتوية."
+  },
+  {
+    "question": "هل يمكن الزراعة في أي وقت؟",
+    "answer": "لا، يجب الالتزام بالموسم المناسب لكل محصول."
+  },
+  {
+    "question": "كيف أجهز التربة للزراعة؟",
+    "answer": "بإزالة الحشائش، الحرث، وإضافة السماد."
+  },
+  {
+    "question": "هل يجب تسميد التربة قبل الزراعة؟",
+    "answer": "نعم، السماد العضوي مهم قبل الزراعة."
+  },
+  {
+    "question": "ما عمق زراعة البذور؟",
+    "answer": "يختلف حسب نوع البذور، لكن غالبًا 2-5 سم."
+  },
+  {
+    "question": "كيف أروي النبات بعد الزراعة؟",
+    "answer": "يتم الري مباشرة بعد الزراعة ثم بشكل منتظم."
+  },
+  {
+    "question": "كيف أعتني بالنبات بعد الزراعة؟",
+    "answer": "بالري، التسميد، إزالة الحشائش، ومراقبة الأمراض."
+  },
+  {
+    "question": "كيف أحمي النبات من الآفات؟",
+    "answer": "باستخدام مبيدات مناسبة أو طرق طبيعية."
+  },
+  {
+    "question": "هل الزراعة تحتاج خبرة؟",
+    "answer": "يمكن التعلم بسهولة مع الإرشاد الصحيح."
+  },
+  {
+    "question": "كم مدة نمو النباتات؟",
+    "answer": "تختلف حسب النوع من أسابيع إلى أشهر."
+  },
+  {
+    "question": "كيف أعرف أن النبات ينمو بشكل جيد؟",
+    "answer": "من خلال لون الأوراق والنمو الطبيعي."
+  },
+  {
+    "question": "ما أسباب فشل الزراعة؟",
+    "answer": "سوء التربة، الري الخاطئ، نقص السماد، أو الآفات."
+  },
+  {
+    "question": "هل يمكن الزراعة في أصص؟",
+    "answer": "نعم، يمكن زراعة العديد من النباتات في أصص."
+  },
+  {
+    "question": "كيف أزرع في المنزل؟",
+    "answer": "باستخدام أصص وتربة مناسبة وري منتظم."
+  },
+  {
+    "question": "ما الفرق بين الزراعة بالبذور والشتلات؟",
+    "answer": "البذور تبدأ من الصفر، والشتلات تكون جاهزة للنمو أسرع."
+  },
+  {
+    "question": "أيهم أفضل البذور أم الشتلات؟",
+    "answer": "الشتلات أسرع، لكن البذور أقل تكلفة."
+  },
+  {
+    "question": "كيف أزيد إنتاج المحصول؟",
+    "answer": "بالري الجيد، التسميد المناسب، واختيار التربة المناسبة."
+  },
+  {
+    "question": "هل يمكن الزراعة بدون تربة؟",
+    "answer": "نعم، باستخدام الزراعة المائية (Hydroponics)."
+  },
+  {
+    "question": "ما هي الزراعة المائية؟",
+    "answer": "هي زراعة النباتات في الماء بدون تربة باستخدام محاليل غذائية."
+  },
+  {
+    "question": "هل الزراعة المائية أفضل؟",
+    "answer": "توفر مياه وتعطي نتائج جيدة لكنها تحتاج تكلفة."
+  },
+  {
+    "question": "كيف أبدأ مشروع زراعي؟",
+    "answer": "اختيار محصول، تجهيز الأرض، دراسة التكاليف، ثم البدء."
+  },
+  {
+    "question": "كيف أزرع الأرز؟",
+    "answer": "يتم تجهيز أرض طينية، غمرها بالمياه، ثم نثر البذور، مع الحفاظ على مستوى المياه حتى الحصاد."
+  },
+  {
+    "question": "كيف أزرع الشعير؟",
+    "answer": "يتم نثر البذور في تربة جيدة، مع ري معتدل، والحصاد بعد 3-4 أشهر."
+  },
+  {
+    "question": "كيف أزرع العدس؟",
+    "answer": "تزرع البذور في تربة جيدة التصريف، مع ري خفيف، والحصاد بعد 3 أشهر تقريبًا."
+  },
+  {
+    "question": "كيف أزرع الفول؟",
+    "answer": "تزرع البذور في صفوف، مع ري منتظم، والتسميد، والحصاد بعد 3-4 أشهر."
+  },
+  {
+    "question": "كيف أزرع الجزر؟",
+    "answer": "تزرع البذور في تربة رملية، مع ري منتظم، والحصاد بعد 2-3 أشهر."
+  },
+  {
+    "question": "كيف أزرع الخس؟",
+    "answer": "تزرع البذور أو الشتلات، مع ري خفيف مستمر، والحصاد بعد 1-2 شهر."
+  },
+  {
+    "question": "كيف أزرع الكرنب؟",
+    "answer": "تزرع الشتلات في تربة جيدة، مع ري منتظم، والتسميد حتى الحصاد."
+  },
+  {
+    "question": "كيف أزرع الباذنجان؟",
+    "answer": "تزرع الشتلات، مع ري منتظم وتسميد، والحصاد بعد 3 أشهر."
+  },
+  {
+    "question": "كيف أزرع الكوسة؟",
+    "answer": "تزرع البذور في تربة جيدة، مع ري مستمر، والحصاد بعد 40-60 يوم."
+  },
+  {
+    "question": "كيف أزرع البطيخ؟",
+    "answer": "تزرع البذور في تربة رملية، مع ري معتدل، والحصاد بعد 3 أشهر."
+  },
+  {
+    "question": "كيف أزرع الشمام؟",
+    "answer": "تزرع البذور في تربة جيدة التصريف، مع ري منتظم، والحصاد بعد 2-3 أشهر."
+  },
+  {
+    "question": "كيف أزرع العنب؟",
+    "answer": "تزرع الشتلات، مع توفير دعائم، والري المنتظم، والتقليم."
+  },
+  {
+    "question": "كيف أزرع النخيل؟",
+    "answer": "تزرع الفسائل، مع ري منتظم، والتسميد، والعناية المستمرة."
+  },
+  {
+    "question": "كيف أزرع الزيتون؟",
+    "answer": "تزرع الشتلات في تربة جيدة، مع ري معتدل، وتقليم مستمر."
+  },
+  {
+    "question": "كيف أزرع المانجو؟",
+    "answer": "تزرع الشتلات، مع ري منتظم، وتسميد، وتحتاج مناخ دافئ."
+  },
+  {
+    "question": "كيف أزرع البرتقال؟",
+    "answer": "تزرع الشتلات، مع ري منتظم، وتسميد، ومتابعة الآفات."
+  },
+  {
+    "question": "كيف أزرع الليمون؟",
+    "answer": "تزرع الشتلات، مع ري معتدل، وتسميد دوري."
+  },
+  {
+    "question": "كيف أزرع التفاح؟",
+    "answer": "تزرع الشتلات في مناطق باردة نسبيًا، مع ري وتسميد."
+  },
+  {
+    "question": "كيف أزرع الموز؟",
+    "answer": "تزرع الفسائل، مع ري غزير، وتسميد مستمر."
+  },
+  {
+    "question": "كيف أزرع القصب؟",
+    "answer": "تزرع قطع من الساق، مع ري غزير، والحصاد بعد عدة أشهر."
+  },
+  {
+    "question": "How do I start farming?",
+    "answer": "Start by preparing the soil, choosing the right crop, then planting, irrigation, and monitoring."
+  },
+  {
+    "question": "What are the steps of growing any crop?",
+    "answer": "Soil preparation, adding fertilizer, planting seeds, irrigation, fertilization, and harvesting."
+  },
+  {
+    "question": "How do I grow wheat?",
+    "answer": "The land is plowed, seeds are sown, irrigated after planting, fertilized, and harvested after about 4 months."
+  },
+  {
+    "question": "How do I grow maize?",
+    "answer": "Seeds are planted in rows, with regular irrigation and fertilization after two weeks."
+  },
+  {
+    "question": "How do I grow tomatoes?",
+    "answer": "Seedlings are planted, with plant support, regular irrigation, and continuous fertilization."
+  },
+  {
+    "question": "How do I grow potatoes?",
+    "answer": "Potato pieces are planted in soil, with regular irrigation and fertilization."
+  },
+  {
+    "question": "How do I grow cucumbers?",
+    "answer": "Seeds or seedlings are planted with support and regular irrigation."
+  },
+  {
+    "question": "How do I grow onions?",
+    "answer": "Seedlings are planted in rows with moderate irrigation."
+  },
+  {
+    "question": "How do I grow peppers?",
+    "answer": "Seedlings are planted in good soil with regular irrigation and fertilization."
+  },
+  {
+    "question": "How do I grow strawberries?",
+    "answer": "Seedlings are planted in well-drained soil with continuous light irrigation."
+  },
+  {
+    "question": "What is the best time for farming?",
+    "answer": "It depends on the crop; there are summer and winter crops."
+  },
+  {
+    "question": "Can farming be done at any time?",
+    "answer": "No, each crop has a specific growing season."
+  },
+  {
+    "question": "How do I prepare soil for farming?",
+    "answer": "By removing weeds, plowing the soil, and adding fertilizer."
+  },
+  {
+    "question": "Should I fertilize soil before planting?",
+    "answer": "Yes, organic fertilizer is important before planting."
+  },
+  {
+    "question": "How deep should seeds be planted?",
+    "answer": "It depends on the seed type, usually 2–5 cm."
+  },
+  {
+    "question": "How do I irrigate after planting?",
+    "answer": "Water immediately after planting, then continue regularly."
+  },
+  {
+    "question": "How do I care for plants after planting?",
+    "answer": "Through irrigation, fertilization, weeding, and disease monitoring."
+  },
+  {
+    "question": "How do I protect plants from pests?",
+    "answer": "By using suitable pesticides or natural methods."
+  },
+  {
+    "question": "Do I need experience for farming?",
+    "answer": "It can be learned easily with proper guidance."
+  },
+  {
+    "question": "How long do plants take to grow?",
+    "answer": "It varies depending on the crop, from weeks to months."
+  },
+  {
+    "question": "How do I know if a plant is growing well?",
+    "answer": "By observing healthy leaf color and normal growth."
+  },
+  {
+    "question": "What causes farming failure?",
+    "answer": "Poor soil, incorrect irrigation, lack of fertilizer, or pests."
+  },
+  {
+    "question": "Can I farm in pots?",
+    "answer": "Yes, many plants can be grown in pots."
+  },
+  {
+    "question": "How do I grow plants at home?",
+    "answer": "Using pots, suitable soil, and regular watering."
+  },
+  {
+    "question": "What is the difference between seeds and seedlings?",
+    "answer": "Seeds start from scratch, while seedlings grow faster."
+  },
+  {
+    "question": "Which is better, seeds or seedlings?",
+    "answer": "Seedlings are faster, but seeds are cheaper."
+  },
+  {
+    "question": "How can I increase crop yield?",
+    "answer": "Through proper irrigation, fertilization, and soil selection."
+  },
+  {
+    "question": "Can farming be done without soil?",
+    "answer": "Yes, using hydroponics."
+  },
+  {
+    "question": "What is hydroponics?",
+    "answer": "It is growing plants in water without soil using nutrient solutions."
+  },
+  {
+    "question": "Is hydroponics better?",
+    "answer": "It saves water and gives good results but requires higher cost."
+  },
+  {
+    "question": "How do I start an agricultural project?",
+    "answer": "Choose a crop, prepare land, study costs, then start farming."
+  },
+  {
+    "question": "How do I grow rice?",
+    "answer": "Prepare clay soil, flood it with water, then sow the seeds while maintaining water levels until harvest."
+  },
+  {
+    "question": "How do I grow barley?",
+    "answer": "Sow seeds in good soil with moderate irrigation, and harvest after 3–4 months."
+  },
+  {
+    "question": "How do I grow lentils?",
+    "answer": "Plant seeds in well-drained soil with light irrigation, and harvest after about 3 months."
+  },
+  {
+    "question": "How do I grow fava beans?",
+    "answer": "Plant seeds in rows with regular irrigation and fertilization, and harvest after 3–4 months."
+  },
+  {
+    "question": "How do I grow carrots?",
+    "answer": "Plant seeds in sandy soil with regular irrigation, and harvest after 2–3 months."
+  },
+  {
+    "question": "How do I grow lettuce?",
+    "answer": "Plant seeds or seedlings with light and continuous irrigation, and harvest after 1–2 months."
+  },
+  {
+    "question": "How do I grow cabbage?",
+    "answer": "Plant seedlings in good soil with regular irrigation and fertilization until harvest."
+  },
+  {
+    "question": "How do I grow eggplant?",
+    "answer": "Plant seedlings with regular irrigation and fertilization, and harvest after about 3 months."
+  },
+  {
+    "question": "How do I grow zucchini?",
+    "answer": "Plant seeds in good soil with continuous irrigation, and harvest after 40–60 days."
+  },
+  {
+    "question": "How do I grow watermelon?",
+    "answer": "Plant seeds in sandy soil with moderate irrigation, and harvest after about 3 months."
+  },
+  {
+    "question": "How do I grow melon?",
+    "answer": "Plant seeds in well-drained soil with regular irrigation, and harvest after 2–3 months."
+  },
+  {
+    "question": "How do I grow grapes?",
+    "answer": "Plant seedlings, provide support structures, irrigate regularly, and prune vines."
+  },
+  {
+    "question": "How do I grow date palms?",
+    "answer": "Plant offshoots, irrigate regularly, fertilize, and maintain continuous care."
+  },
+  {
+    "question": "How do I grow olives?",
+    "answer": "Plant seedlings in good soil, irrigate moderately, and prune regularly."
+  },
+  {
+    "question": "How do I grow mangoes?",
+    "answer": "Plant seedlings, irrigate regularly, fertilize, and ensure a warm climate."
+  },
+  {
+    "question": "How do I grow oranges?",
+    "answer": "Plant seedlings, irrigate regularly, fertilize, and monitor pests."
+  },
+  {
+    "question": "How do I grow lemons?",
+    "answer": "Plant seedlings, irrigate moderately, and apply periodic fertilization."
+  },
+  {
+    "question": "How do I grow apples?",
+    "answer": "Plant seedlings in relatively cold regions with irrigation and fertilization."
+  },
+  {
+    "question": "How do I grow bananas?",
+    "answer": "Plant suckers, irrigate heavily, and apply continuous fertilization."
+  },
+  {
+    "question": "How do I grow sugarcane?",
+    "answer": "Plant stem cuttings, irrigate heavily, and harvest after several months."
+  },
+  {
+    "question": "لماذا النبات بيصفر؟",
+    "answer": "اصفرار النبات يحدث بسبب نقص العناصر الغذائية مثل النيتروجين أو بسبب زيادة أو قلة الري أو إصابة بالأمراض الفطرية."
+  },
+  {
+    "question": "ما سبب اصفرار أوراق النبات؟",
+    "answer": "قد يكون السبب نقص السماد، سوء الري، أو وجود آفات تمتص غذاء النبات."
+  },
+  {
+    "question": "لماذا المحصول لا ينمو بشكل جيد؟",
+    "answer": "ضعف النمو قد يكون بسبب تربة فقيرة، نقص السماد، سوء الري، أو إصابة النبات بالأمراض."
+  },
+  {
+    "question": "ما أسباب توقف نمو النبات؟",
+    "answer": "من الأسباب نقص العناصر الغذائية، مشاكل في التربة، أو هجوم الحشرات على الجذور."
+  },
+  {
+    "question": "كيف أعالج الحشرات في النبات؟",
+    "answer": "يمكن استخدام مبيدات حشرية مناسبة أو استخدام طرق طبيعية مثل الزيوت النباتية أو تنظيف النبات."
+  },
+  {
+    "question": "ما أفضل طريقة لمكافحة الحشرات؟",
+    "answer": "استخدام مبيدات آمنة، والمتابعة الدورية للنبات، والتخلص من الأوراق المصابة."
+  },
+  {
+    "question": "كيف أحمي المحصول من الأمراض؟",
+    "answer": "بالتسميد الجيد، الري المناسب، اختيار تربة صحية، ومراقبة النبات باستمرار."
+  },
+  {
+    "question": "ما طرق الوقاية من أمراض النباتات؟",
+    "answer": "تنظيف التربة، استخدام بذور سليمة، والرش الوقائي بالمبيدات."
+  },
+  {
+    "question": "ما علامات مرض النبات؟",
+    "answer": "ظهور بقع على الأوراق، اصفرار، ذبول، ضعف النمو، أو تعفن الجذور."
+  },
+  {
+    "question": "كيف أعرف أن النبات مريض؟",
+    "answer": "من خلال تغير لون الأوراق، توقف النمو، أو تساقط الأوراق."
+  },
+  {
+    "question": "ما سبب ذبول النبات؟",
+    "answer": "قلة المياه، أو تعفن الجذور، أو إصابة فطرية أو بكتيرية."
+  },
+  {
+    "question": "هل زيادة المياه تسبب أمراض؟",
+    "answer": "نعم، زيادة الري تسبب تعفن الجذور وانتشار الفطريات."
+  },
+  {
+    "question": "هل قلة المياه تضر النبات؟",
+    "answer": "نعم، تسبب جفاف النبات وضعف مقاومته للأمراض."
+  },
+  {
+    "question": "ما سبب وجود بقع على الأوراق؟",
+    "answer": "غالبًا بسبب أمراض فطرية أو نقص عناصر غذائية."
+  },
+  {
+    "question": "كيف أعالج بقع الأوراق؟",
+    "answer": "باستخدام مبيدات فطرية وتحسين التهوية وتقليل الرطوبة."
+  },
+  {
+    "question": "ما هو تعفن الجذور؟",
+    "answer": "مرض يحدث بسبب زيادة المياه وسوء التصريف ويؤدي إلى موت الجذور."
+  },
+  {
+    "question": "كيف أحمي الجذور من التعفن؟",
+    "answer": "بتحسين الصرف وتقليل الري واستخدام تربة جيدة."
+  },
+  {
+    "question": "ما هي الآفات الزراعية؟",
+    "answer": "هي حشرات وكائنات تهاجم النبات وتسبب تلف الأوراق والجذور."
+  },
+  {
+    "question": "ما أشهر الآفات في الزراعة؟",
+    "answer": "مثل المن، الذبابة البيضاء، دودة الأوراق، والحشرات القارضة."
+  },
+  {
+    "question": "كيف أتعرف على وجود آفات في النبات؟",
+    "answer": "من خلال وجود ثقوب في الأوراق أو حشرات صغيرة أو ضعف عام في النبات."
+  },
+  {
+    "question": "هل يمكن علاج كل أمراض النبات؟",
+    "answer": "ليس كلها، بعض الأمراض يمكن السيطرة عليها وبعضها يحتاج إزالة النبات المصاب."
+  },
+  {
+    "question": "ما أخطر أمراض النباتات؟",
+    "answer": "الأمراض الفيروسية لأنها تنتشر بسرعة ولا يوجد لها علاج مباشر."
+  },
+  {
+    "question": "كيف أفرق بين نقص السماد والمرض؟",
+    "answer": "نقص السماد يظهر تدريجيًا، بينما الأمراض تظهر بقع أو ذبول مفاجئ."
+  },
+  {
+    "question": "ما علاقة التربة بأمراض النبات؟",
+    "answer": "التربة السيئة أو الملوثة تزيد فرص الإصابة بالأمراض."
+  },
+  {
+    "question": "كيف أوقف انتشار المرض في النبات؟",
+    "answer": "بعزل النبات المصاب وإزالة الأجزاء التالفة واستخدام مبيدات مناسبة."
+  },
+  {
+    "question": "هل يمكن إنقاذ النبات بعد المرض؟",
+    "answer": "نعم إذا تم اكتشاف المرض مبكرًا وعلاجه بسرعة."
+  },
+  {
+    "question": "ما أفضل طرق حماية النبات؟",
+    "answer": "الري الصحيح، التسميد المتوازن، والمتابعة الدورية."
+  },
+  {
+    "question": "هل المناخ يؤثر على الأمراض؟",
+    "answer": "نعم، الرطوبة العالية والحرارة تساعد على انتشار الفطريات."
+  },
+  {
+    "question": "كيف أتعامل مع نبات ضعيف؟",
+    "answer": "بتحسين الري، إضافة سماد مناسب، وفحصه من الآفات."
+  },
+  {
+    "question": "Why do plants turn yellow?",
+    "answer": "Plant yellowing occurs due to nutrient deficiencies such as nitrogen, overwatering or underwatering, or fungal infections."
+  },
+  {
+    "question": "What causes yellow leaves in plants?",
+    "answer": "It may be caused by lack of fertilizer, improper irrigation, or pests that suck plant nutrients."
+  },
+  {
+    "question": "Why is my crop not growing well?",
+    "answer": "Poor growth may be due to low soil fertility, lack of fertilizer, improper watering, or plant diseases."
+  },
+  {
+    "question": "What causes stunted plant growth?",
+    "answer": "Causes include nutrient deficiencies, soil problems, or pest attacks on roots."
+  },
+  {
+    "question": "How do I treat insects on plants?",
+    "answer": "You can use suitable insecticides or natural methods like plant oils and cleaning infected areas."
+  },
+  {
+    "question": "What is the best way to control insects?",
+    "answer": "Use safe pesticides, regularly monitor plants, and remove infected leaves."
+  },
+  {
+    "question": "How do I protect crops from diseases?",
+    "answer": "By proper fertilization, correct irrigation, using healthy soil, and continuous monitoring."
+  },
+  {
+    "question": "What are ways to prevent plant diseases?",
+    "answer": "Soil cleaning, using healthy seeds, and preventive pesticide spraying."
+  },
+  {
+    "question": "What are plant disease symptoms?",
+    "answer": "Spots on leaves, yellowing, wilting, weak growth, or root rot."
+  },
+  {
+    "question": "How do I know if a plant is sick?",
+    "answer": "By changes in leaf color, stopped growth, or leaf drop."
+  },
+  {
+    "question": "What causes plant wilting?",
+    "answer": "Lack of water, root rot, or fungal and bacterial infections."
+  },
+  {
+    "question": "Does overwatering cause diseases?",
+    "answer": "Yes, overwatering leads to root rot and fungal growth."
+  },
+  {
+    "question": "Does underwatering harm plants?",
+    "answer": "Yes, it causes dehydration and weak plant resistance."
+  },
+  {
+    "question": "What causes spots on leaves?",
+    "answer": "Usually fungal diseases or nutrient deficiencies."
+  },
+  {
+    "question": "How do I treat leaf spots?",
+    "answer": "By using fungicides, improving ventilation, and reducing humidity."
+  },
+  {
+    "question": "What is root rot?",
+    "answer": "A disease caused by excess water and poor drainage that kills plant roots."
+  },
+  {
+    "question": "How can I prevent root rot?",
+    "answer": "By improving drainage, reducing irrigation, and using good soil."
+  },
+  {
+    "question": "What are agricultural pests?",
+    "answer": "Insects and organisms that attack plants and damage leaves and roots."
+  },
+  {
+    "question": "What are common crop pests?",
+    "answer": "Aphids, whiteflies, leafworms, and chewing insects."
+  },
+  {
+    "question": "How do I detect pests in plants?",
+    "answer": "By holes in leaves, visible insects, or weak plant growth."
+  },
+  {
+    "question": "Can all plant diseases be treated?",
+    "answer": "No, some can be controlled while others require removing infected plants."
+  },
+  {
+    "question": "What are the most dangerous plant diseases?",
+    "answer": "Viral diseases because they spread quickly and have no direct cure."
+  },
+  {
+    "question": "How do I distinguish nutrient deficiency from disease?",
+    "answer": "Nutrient deficiency develops gradually, while diseases cause sudden spots or wilting."
+  },
+  {
+    "question": "How does soil affect plant diseases?",
+    "answer": "Poor or contaminated soil increases the risk of plant infections."
+  },
+  {
+    "question": "How do I stop disease spread in plants?",
+    "answer": "By isolating infected plants, removing damaged parts, and using proper treatments."
+  },
+  {
+    "question": "Can a diseased plant be saved?",
+    "answer": "Yes, if the disease is detected early and treated quickly."
+  },
+  {
+    "question": "What are the best plant protection methods?",
+    "answer": "Proper irrigation, balanced fertilization, and regular monitoring."
+  },
+  {
+    "question": "Does climate affect plant diseases?",
+    "answer": "Yes, high humidity and heat encourage fungal growth."
+  },
+  {
+    "question": "How do I treat a weak plant?",
+    "answer": "Improve irrigation, add suitable fertilizer, and check for pests."
+  },
+  {
+    "question": "هل الطقس مناسب للزراعة؟",
+    "answer": "يعتمد على نوع المحصول، فبعض المحاصيل تحتاج حرارة عالية وأخرى تحتاج جو بارد أو معتدل."
+  },
+  {
+    "question": "متى أزرع في الصيف أم الشتاء؟",
+    "answer": "يوجد محاصيل صيفية مثل الذرة والطماطم، ومحاصيل شتوية مثل القمح والفول."
+  },
+  {
+    "question": "ما تأثير الحرارة العالية على النبات؟",
+    "answer": "الحرارة العالية تسبب فقدان الماء، ذبول النبات، وتقلل من الإنتاج."
+  },
+  {
+    "question": "هل الأمطار مفيدة للنبات؟",
+    "answer": "نعم، الأمطار توفر مياه طبيعية للنبات لكنها قد تسبب مشاكل إذا كانت غزيرة."
+  },
+  {
+    "question": "هل المطر الغزير يضر النبات؟",
+    "answer": "نعم، قد يؤدي إلى تعفن الجذور وغسل العناصر الغذائية من التربة."
+  },
+  {
+    "question": "ما تأثير الجفاف على المحاصيل؟",
+    "answer": "الجفاف يقلل نمو النبات ويؤدي إلى ضعف الإنتاج أو موت النبات."
+  },
+  {
+    "question": "هل الرطوبة مهمة للنبات؟",
+    "answer": "نعم، الرطوبة تساعد على نمو النبات لكن زيادتها قد تسبب أمراض فطرية."
+  },
+  {
+    "question": "ما هو أفضل مناخ للزراعة؟",
+    "answer": "المناخ المعتدل هو الأفضل لمعظم المحاصيل لأنه يجمع بين الحرارة المناسبة والرطوبة المتوازنة."
+  },
+  {
+    "question": "كيف تؤثر الرياح على النباتات؟",
+    "answer": "الرياح القوية قد تكسر النباتات وتزيد فقدان الماء من الأوراق."
+  },
+  {
+    "question": "هل الصقيع يضر النبات؟",
+    "answer": "نعم، الصقيع يسبب تلف الخلايا النباتية وقد يؤدي إلى موت النبات."
+  },
+  {
+    "question": "ما هو أفضل وقت للري حسب الطقس؟",
+    "answer": "أفضل وقت للري هو الصباح الباكر أو بعد غروب الشمس لتقليل التبخر."
+  },
+  {
+    "question": "هل الطقس الحار يزيد الحاجة للمياه؟",
+    "answer": "نعم، الحرارة العالية تزيد من تبخر الماء وتحتاج ري أكثر."
+  },
+  {
+    "question": "هل الطقس البارد يقلل نمو النبات؟",
+    "answer": "نعم، معظم النباتات تنمو ببطء في درجات الحرارة المنخفضة."
+  },
+  {
+    "question": "كيف أعرف أن الطقس مناسب للمحصول؟",
+    "answer": "بمقارنة درجة الحرارة والرطوبة مع متطلبات كل محصول."
+  },
+  {
+    "question": "هل يمكن الزراعة في الشتاء؟",
+    "answer": "نعم، ولكن لمحاصيل تتحمل البرودة مثل القمح والبازلاء."
+  },
+  {
+    "question": "هل يمكن الزراعة في الصيف؟",
+    "answer": "نعم، لمحاصيل تتحمل الحرارة مثل الذرة والبطيخ والطماطم."
+  },
+  {
+    "question": "ما تأثير تغير المناخ على الزراعة؟",
+    "answer": "يؤدي إلى تغير مواعيد الزراعة وزيادة المخاطر على المحاصيل."
+  },
+  {
+    "question": "هل الطقس يؤثر على التسميد؟",
+    "answer": "نعم، في الحرارة العالية قد يحتاج النبات تسميد أكثر بسبب سرعة النمو."
+  },
+  {
+    "question": "هل الأمطار تقلل الحاجة للري؟",
+    "answer": "نعم، الأمطار توفر جزء من احتياجات النبات للماء."
+  },
+  {
+    "question": "ما خطر الري أثناء المطر؟",
+    "answer": "قد يؤدي إلى زيادة المياه في التربة وتعفن الجذور."
+  },
+  {
+    "question": "هل يمكن الزراعة في الصحراء؟",
+    "answer": "نعم، باستخدام الري بالتنقيط وتحسين التربة."
+  },
+  {
+    "question": "ما هي أفضل درجات حرارة للزراعة؟",
+    "answer": "معظم النباتات تنمو جيدًا بين 15 إلى 30 درجة مئوية."
+  },
+  {
+    "question": "هل الحرارة المنخفضة مفيدة؟",
+    "answer": "بعض النباتات تحتاج برودة لتحفيز النمو لكنها ليست مناسبة لكل المحاصيل."
+  },
+  {
+    "question": "هل الشمس مهمة للنبات؟",
+    "answer": "نعم، الضوء ضروري لعملية البناء الضوئي ونمو النبات."
+  },
+  {
+    "question": "ما تأثير قلة الشمس على النبات؟",
+    "answer": "تؤدي إلى ضعف النمو واصفرار الأوراق."
+  },
+  {
+    "question": "هل يمكن الزراعة تحت الصوب الزراعية؟",
+    "answer": "نعم، الصوب تساعد على التحكم في درجة الحرارة والرطوبة."
+  },
+  {
+    "question": "ما فائدة الصوب الزراعية؟",
+    "answer": "تحمي النباتات من الطقس القاسي وتزيد الإنتاج."
+  },
+  {
+    "question": "هل الطقس يؤثر على الأمراض الزراعية؟",
+    "answer": "نعم، الرطوبة العالية والحرارة تساعد على انتشار الفطريات."
+  },
+  {
+    "question": "كيف أتعامل مع الطقس القاسي؟",
+    "answer": "باختيار محاصيل مناسبة واستخدام أنظمة ري وحماية جيدة."
+  },
+  {
+    "question": "هل يمكن التنبؤ بالزراعة حسب الطقس؟",
+    "answer": "نعم، يمكن استخدام بيانات الطقس لتحديد أفضل وقت للزراعة."
+  },
+  {
+    "question": "Is the weather suitable for farming?",
+    "answer": "It depends on the crop type, as some crops need high temperatures while others need cold or moderate weather."
+  },
+  {
+    "question": "Should I farm in summer or winter?",
+    "answer": "There are summer crops like maize and tomatoes, and winter crops like wheat and beans."
+  },
+  {
+    "question": "What is the effect of high temperature on plants?",
+    "answer": "High temperatures cause water loss, plant wilting, and reduced yield."
+  },
+  {
+    "question": "Are rainfalls beneficial for plants?",
+    "answer": "Yes, rain provides natural water, but heavy rain may cause problems."
+  },
+  {
+    "question": "Does heavy rain harm plants?",
+    "answer": "Yes, it can cause root rot and wash away nutrients from the soil."
+  },
+  {
+    "question": "What is the effect of drought on crops?",
+    "answer": "Drought reduces plant growth and may lead to weak yield or plant death."
+  },
+  {
+    "question": "Is humidity important for plants?",
+    "answer": "Yes, humidity supports plant growth, but excessive humidity may cause fungal diseases."
+  },
+  {
+    "question": "What is the best climate for farming?",
+    "answer": "A moderate climate is best for most crops as it provides balanced temperature and humidity."
+  },
+  {
+    "question": "How do winds affect plants?",
+    "answer": "Strong winds may break plants and increase water loss from leaves."
+  },
+  {
+    "question": "Does frost damage plants?",
+    "answer": "Yes, frost damages plant cells and may lead to plant death."
+  },
+  {
+    "question": "What is the best time to irrigate based on weather?",
+    "answer": "Early morning or after sunset to reduce water evaporation."
+  },
+  {
+    "question": "Does hot weather increase water needs?",
+    "answer": "Yes, high temperatures increase evaporation and require more irrigation."
+  },
+  {
+    "question": "Does cold weather reduce plant growth?",
+    "answer": "Yes, most plants grow slowly in low temperatures."
+  },
+  {
+    "question": "How do I know if weather is suitable for a crop?",
+    "answer": "By comparing temperature and humidity with the crop requirements."
+  },
+  {
+    "question": "Can farming be done in winter?",
+    "answer": "Yes, but only for cold-tolerant crops like wheat and peas."
+  },
+  {
+    "question": "Can farming be done in summer?",
+    "answer": "Yes, for heat-tolerant crops like maize, watermelon, and tomatoes."
+  },
+  {
+    "question": "What is the impact of climate change on agriculture?",
+    "answer": "It changes planting seasons and increases risks for crops."
+  },
+  {
+    "question": "Does weather affect fertilization?",
+    "answer": "Yes, in high temperatures plants may need more fertilization due to faster growth."
+  },
+  {
+    "question": "Does rainfall reduce irrigation needs?",
+    "answer": "Yes, rain provides part of the water needed by plants."
+  },
+  {
+    "question": "What is the risk of irrigating during rain?",
+    "answer": "It may cause waterlogging and root rot."
+  },
+  {
+    "question": "Can farming be done in deserts?",
+    "answer": "Yes, using drip irrigation and improved soil techniques."
+  },
+  {
+    "question": "What is the best temperature for farming?",
+    "answer": "Most plants grow well between 15°C and 30°C."
+  },
+  {
+    "question": "Is low temperature beneficial?",
+    "answer": "Some plants need cold to grow, but it is not suitable for all crops."
+  },
+  {
+    "question": "Is sunlight important for plants?",
+    "answer": "Yes, light is essential for photosynthesis and plant growth."
+  },
+  {
+    "question": "What happens if plants receive little sunlight?",
+    "answer": "They grow weak and their leaves turn yellow."
+  },
+  {
+    "question": "Can farming be done in greenhouses?",
+    "answer": "Yes, greenhouses help control temperature and humidity."
+  },
+  {
+    "question": "What is the benefit of greenhouses?",
+    "answer": "They protect plants from harsh weather and increase yield."
+  },
+  {
+    "question": "Does weather affect plant diseases?",
+    "answer": "Yes, high humidity and heat encourage fungal growth."
+  },
+  {
+    "question": "How do I handle extreme weather?",
+    "answer": "By choosing suitable crops and using proper irrigation and protection systems."
+  },
+  {
+    "question": "Can farming be predicted using weather data?",
+    "answer": "Yes, weather data can help determine the best planting time."
+  },
+  {
+    "question": "لماذا اختار النظام هذا المحصول؟",
+    "answer": "يختار النظام المحصول بناءً على تحليل بيانات التربة مثل pH وTDS والرطوبة، بالإضافة إلى درجة الحرارة والمناخ وموسم الزراعة، ثم يقارنها بمتطلبات كل محصول لاختيار الأنسب."
+  },
+  {
+    "question": "ما هو تحليل التربة في النظام؟",
+    "answer": "تحليل التربة هو عملية فحص خصائص التربة مثل الحموضة (pH)، الملوحة (TDS)، الرطوبة، ودرجة الحرارة لتحديد مدى صلاحيتها للزراعة."
+  },
+  {
+    "question": "هل يوجد بدائل لمحصول أفضل؟",
+    "answer": "نعم، النظام يقترح أكثر من محصول ويقوم بترتيبهم حسب نسبة النجاح والإنتاجية المتوقعة."
+  },
+  {
+    "question": "ما نسبة نجاح الزراعة للمحصول المقترح؟",
+    "answer": "نسبة النجاح يتم حسابها باستخدام الذكاء الاصطناعي بناءً على تطابق ظروف التربة والمناخ مع احتياجات المحصول."
+  },
+  {
+    "question": "كيف يمكن زيادة الإنتاج الزراعي؟",
+    "answer": "يمكن زيادة الإنتاج من خلال تحسين الري، استخدام السماد المناسب، اختيار التربة المناسبة، ومراقبة الأمراض بشكل مستمر."
+  },
+  {
+    "question": "كيف يعمل النظام الذكي في اختيار المحاصيل؟",
+    "answer": "يعتمد النظام على خوارزميات تقارن بين بيانات التربة ومتطلبات المحاصيل ثم يختار الخيار الأفضل."
+  },
+  {
+    "question": "هل النظام يعتمد على الذكاء الاصطناعي؟",
+    "answer": "نعم، النظام يستخدم الذكاء الاصطناعي لتحليل البيانات وتقديم توصيات زراعية دقيقة."
+  },
+  {
+    "question": "ما البيانات التي يحتاجها النظام لاتخاذ القرار؟",
+    "answer": "يحتاج النظام إلى بيانات مثل نوع التربة، pH، TDS، الرطوبة، درجة الحرارة، ونوع الموسم."
+  },
+  {
+    "question": "هل يمكن للنظام التنبؤ بنجاح المحصول؟",
+    "answer": "نعم، يقوم النظام بحساب احتمالية نجاح المحصول بناءً على البيانات المدخلة."
+  },
+  {
+    "question": "ما دقة توصيات النظام؟",
+    "answer": "تعتمد الدقة على جودة البيانات المدخلة، وكلما كانت البيانات دقيقة زادت دقة التوصيات."
+  },
+  {
+    "question": "هل يمكن للنظام تحسين قرارات المزارع؟",
+    "answer": "نعم، يساعد النظام المزارع في اختيار المحصول المناسب وتقليل المخاطر الزراعية."
+  },
+  {
+    "question": "هل النظام يعطي أكثر من خيار زراعي؟",
+    "answer": "نعم، النظام يعرض عدة خيارات مع ترتيب الأفضل حسب نسبة النجاح."
+  },
+  {
+    "question": "كيف يتم حساب نسبة نجاح المحصول؟",
+    "answer": "يتم الحساب بناءً على مقارنة بيانات التربة مع المتطلبات المثالية لكل محصول باستخدام نموذج ذكاء اصطناعي."
+  },
+  {
+    "question": "هل النظام يساعد في تقليل خسائر الزراعة؟",
+    "answer": "نعم، لأنه يقلل من اختيار المحاصيل غير المناسبة للتربة."
+  },
+  {
+    "question": "هل يمكن استخدام النظام بدون خبرة زراعية؟",
+    "answer": "نعم، النظام مصمم لمساعدة المزارعين المبتدئين بدون الحاجة لخبرة كبيرة."
+  },
+  {
+    "question": "كيف يساعد النظام في تحسين الإنتاج؟",
+    "answer": "من خلال اقتراح أفضل المحاصيل وتحسين طرق الري والتسميد حسب الظروف."
+  },
+  {
+    "question": "هل النظام يأخذ الطقس في الاعتبار؟",
+    "answer": "نعم، الطقس عنصر مهم في تحديد المحصول المناسب."
+  },
+  {
+    "question": "هل النظام يقترح طرق زراعة أيضًا؟",
+    "answer": "نعم، يمكنه تقديم إرشادات زراعية خطوة بخطوة لكل محصول."
+  },
+  {
+    "question": "هل يمكن تطوير النظام مستقبلاً؟",
+    "answer": "نعم، يمكن إضافة بيانات أكثر مثل صور النباتات وأجهزة استشعار ذكية."
+  },
+  {
+    "question": "ما فائدة النظام للمزارع؟",
+    "answer": "يساعد المزارع على اتخاذ قرار صحيح وزيادة الإنتاج وتقليل الخسائر."
+  },
+  {
+    "question": "هل النظام يعتمد على بيانات حقيقية؟",
+    "answer": "نعم، يعتمد على بيانات التربة والمناخ والمزارع المدخلة."
+  },
+  {
+    "question": "هل يمكن ربط النظام بـ IoT؟",
+    "answer": "نعم، يمكن ربطه بحساسات لقياس التربة والماء والحرارة بشكل مباشر."
+  },
+  {
+    "question": "ما الهدف من النظام الذكي؟",
+    "answer": "تحسين القرارات الزراعية باستخدام تحليل البيانات والذكاء الاصطناعي."
+  },
+  {
+    "question": "Why did the system choose this crop?",
+    "answer": "The system selects the crop based on soil data analysis such as pH, TDS, and moisture, in addition to temperature, climate, and planting season, then matches it with crop requirements to choose the best option."
+  },
+  {
+    "question": "What is soil analysis in the system?",
+    "answer": "Soil analysis is the process of checking soil properties such as pH, salinity (TDS), moisture, and temperature to determine its suitability for farming."
+  },
+  {
+    "question": "Are there alternative better crops?",
+    "answer": "Yes, the system suggests multiple crops and ranks them based on suitability and expected productivity."
+  },
+  {
+    "question": "What is the success rate of the recommended crop?",
+    "answer": "The success rate is calculated using AI based on how well soil and climate conditions match crop requirements."
+  },
+  {
+    "question": "How can I increase agricultural production?",
+    "answer": "Production can be increased by improving irrigation, using appropriate fertilizers, selecting suitable soil, and monitoring plant health regularly."
+  },
+  {
+    "question": "How does the AI system select crops?",
+    "answer": "The system uses algorithms that compare soil data with crop requirements to select the best option."
+  },
+  {
+    "question": "Does the system use artificial intelligence?",
+    "answer": "Yes, the system uses AI to analyze data and provide accurate agricultural recommendations."
+  },
+  {
+    "question": "What data does the system need to make decisions?",
+    "answer": "It needs soil type, pH, TDS, moisture, temperature, and seasonal data."
+  },
+  {
+    "question": "Can the system predict crop success?",
+    "answer": "Yes, it calculates the probability of crop success based on input data."
+  },
+  {
+    "question": "How accurate are the system recommendations?",
+    "answer": "Accuracy depends on data quality; the more accurate the data, the better the recommendations."
+  },
+  {
+    "question": "Can the system improve farmer decisions?",
+    "answer": "Yes, it helps farmers choose the right crop and reduce agricultural risks."
+  },
+  {
+    "question": "Does the system suggest multiple crops?",
+    "answer": "Yes, it provides a ranked list of crops based on suitability."
+  },
+  {
+    "question": "How is crop success rate calculated?",
+    "answer": "It is calculated by comparing soil data with ideal crop requirements using an AI model."
+  },
+  {
+    "question": "Does the system help reduce farming losses?",
+    "answer": "Yes, it reduces losses by preventing unsuitable crop selection."
+  },
+  {
+    "question": "Can beginners use the system?",
+    "answer": "Yes, it is designed to assist beginner farmers without requiring advanced experience."
+  },
+  {
+    "question": "How does the system improve production?",
+    "answer": "By recommending the best crops and optimizing irrigation and fertilization methods."
+  },
+  {
+    "question": "Does the system consider weather conditions?",
+    "answer": "Yes, weather is an important factor in crop selection."
+  },
+  {
+    "question": "Does the system provide farming instructions?",
+    "answer": "Yes, it can provide step-by-step farming guidance for each crop."
+  },
+  {
+    "question": "Can the system be improved in the future?",
+    "answer": "Yes, it can be enhanced with more data such as plant images and smart sensors."
+  },
+  {
+    "question": "What is the benefit of the system for farmers?",
+    "answer": "It helps farmers make better decisions, increase yield, and reduce losses."
+  },
+  {
+    "question": "Does the system use real data?",
+    "answer": "Yes, it relies on soil, climate, and user-provided data."
+  },
+  {
+    "question": "Can the system be connected to IoT?",
+    "answer": "Yes, it can be integrated with sensors to measure soil, water, and temperature in real time."
+  },
+  {
+    "question": "What is the goal of the AI system?",
+    "answer": "To improve agricultural decision-making using data analysis and artificial intelligence."
+  }
+]
